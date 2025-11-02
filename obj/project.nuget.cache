@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "Wth+HJNyTPZg1IVHbm+gAM6uaHqp+iOXR2pAbsmOgHISSpQ0NTOTMBjTbMChIZDKMtsnMLqJY4zD0a87HqOAVg==",
+  "success": false,
+  "projectFilePath": "E:\\רבקי - תכנות\\פרקטיקוד\\cli\\cli\\cli.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "libraryId": "System.CommandLIne"
+    }
+  ]
+}
